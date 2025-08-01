@@ -6636,6 +6636,7 @@ button.close {
   margin-bottom: 20px;
   display: flex;
   justify-content: center;
+  width: 100%;
 }
 .form .input-row,
 .form .result-row {
